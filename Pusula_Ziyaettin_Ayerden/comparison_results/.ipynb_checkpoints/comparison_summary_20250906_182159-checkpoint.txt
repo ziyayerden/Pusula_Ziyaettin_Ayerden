@@ -1,0 +1,93 @@
+PIPELINE COMPARISON RESULTS
+Generated on: 2025-09-06 18:21:59
+============================================================
+
+DATASET ANALYSIS:
+------------------------------
+
+Pre.ipynb:
+  📊 Shape: (2235, 592)
+  📊 Columns: 592
+  ❓ Missing values: 0
+  💾 Memory: 10.09 MB
+  🏷️ Label encoded: 3
+  🏷️ MultiLabel binary: 586
+  📈 Numeric: 3
+
+Pipeline_Notebook.ipynb:
+  📊 Shape: (2235, 592)
+  📊 Columns: 592
+  ❓ Missing values: 0
+  💾 Memory: 10.09 MB
+  🏷️ Label encoded: 3
+  🏷️ MultiLabel binary: 586
+  📈 Numeric: 3
+
+main.py (Modüler):
+  📊 Shape: (2235, 592)
+  📊 Columns: 592
+  ❓ Missing values: 0
+  💾 Memory: 10.09 MB
+  🏷️ Label encoded: 3
+  🏷️ MultiLabel binary: 586
+  📈 Numeric: 3
+
+run_pipeline.py (Basit):
+  📊 Shape: (2235, 592)
+  📊 Columns: 592
+  ❓ Missing values: 0
+  💾 Memory: 10.09 MB
+  🏷️ Label encoded: 3
+  🏷️ MultiLabel binary: 586
+  📈 Numeric: 3
+
+PAIRWISE COMPARISONS:
+------------------------------
+
+Pre.ipynb vs Pipeline_Notebook.ipynb:
+  🔍 Shape match: ✅
+  🔍 Columns match: ✅
+  🔍 Values match: ✅
+
+Pre.ipynb vs main.py (Modüler):
+  🔍 Shape match: ✅
+  🔍 Columns match: ✅
+  🔍 Values match: ✅
+
+Pre.ipynb vs run_pipeline.py (Basit):
+  🔍 Shape match: ✅
+  🔍 Columns match: ✅
+  🔍 Values match: ✅
+
+Pipeline_Notebook.ipynb vs main.py (Modüler):
+  🔍 Shape match: ✅
+  🔍 Columns match: ✅
+  🔍 Values match: ✅
+
+Pipeline_Notebook.ipynb vs run_pipeline.py (Basit):
+  🔍 Shape match: ✅
+  🔍 Columns match: ✅
+  🔍 Values match: ✅
+
+main.py (Modüler) vs run_pipeline.py (Basit):
+  🔍 Shape match: ✅
+  🔍 Columns match: ✅
+  🔍 Values match: ✅
+
+SUMMARY:
+------------------------------
+✅ Identical pairs: 6
+❌ Different pairs: 0
+
+🎉 IDENTICAL RESULTS:
+  ✅ Pre.ipynb vs Pipeline_Notebook.ipynb
+  ✅ Pre.ipynb vs main.py (Modüler)
+  ✅ Pre.ipynb vs run_pipeline.py (Basit)
+  ✅ Pipeline_Notebook.ipynb vs main.py (Modüler)
+  ✅ Pipeline_Notebook.ipynb vs run_pipeline.py (Basit)
+  ✅ main.py (Modüler) vs run_pipeline.py (Basit)
+
+🎉 ALL RESULTS ARE IDENTICAL!
+📊 All datasets have shape: (2235, 592)
+📊 All datasets have 592 columns
+📊 All datasets have 0 missing values

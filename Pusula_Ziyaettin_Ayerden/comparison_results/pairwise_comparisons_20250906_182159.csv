@@ -1,0 +1,7 @@
+names,shape_match,columns_match,values_match,missing_values,memory_usage,differences
+Pre.ipynb vs Pipeline_Notebook.ipynb,True,True,True,"(0, 0)","(10.09, 10.09)",0
+Pre.ipynb vs main.py (Modüler),True,True,True,"(0, 0)","(10.09, 10.09)",0
+Pre.ipynb vs run_pipeline.py (Basit),True,True,True,"(0, 0)","(10.09, 10.09)",0
+Pipeline_Notebook.ipynb vs main.py (Modüler),True,True,True,"(0, 0)","(10.09, 10.09)",0
+Pipeline_Notebook.ipynb vs run_pipeline.py (Basit),True,True,True,"(0, 0)","(10.09, 10.09)",0
+main.py (Modüler) vs run_pipeline.py (Basit),True,True,True,"(0, 0)","(10.09, 10.09)",0

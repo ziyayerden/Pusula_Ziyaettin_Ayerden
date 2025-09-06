@@ -1,0 +1,5 @@
+name,shape,columns,missing_values,memory_mb,label_encoded,multilabel,numeric
+Pre.ipynb,"(2235, 592)",592,0,10.09,3,586,3
+Pipeline_Notebook.ipynb,"(2235, 592)",592,0,10.09,3,586,3
+main.py (Modüler),"(2235, 592)",592,0,10.09,3,586,3
+run_pipeline.py (Basit),"(2235, 592)",592,0,10.09,3,586,3

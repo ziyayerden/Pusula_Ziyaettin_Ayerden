@@ -1,0 +1,9 @@
+pandas>=1.3.0          # Veri manipülasyonu ve analizi
+numpy>=1.21.0          # Sayısal hesaplamalar
+scikit-learn>=1.0.0    # ML araçları (SimpleImputer, KNNImputer, LabelEncoder, MultiLabelBinarizer)
+openpyxl>=3.0.0        # Excel dosya okuma
+matplotlib>=3.5.0      # Görselleştirme
+seaborn>=0.11.0        # İstatistiksel görselleştirme
+scipy>=1.7.0           # İstatistiksel testler (f_oneway, chi2_contingency)
+missingno>=0.5.0       # Eksik veri görselleştirme
+jupyter>=1.0.0         # Notebook çalıştırma
